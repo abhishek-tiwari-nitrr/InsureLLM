@@ -1,0 +1,26 @@
+# name  url   (aim for 200+ documents for a useful corpus; PDFs you save in data/pdfs are used too)
+# Every URL below was checked on 2026-12-10 to serve a PDF. Some sites block cloud IPs, so run `uv run insurellm fetch` on your own machine first: Modal then uses the copies in data/pdfs.
+#
+# --- India: IRDAI-hosted standard product wordings
+arogya_sanjeevani_tataaig https://irdai.gov.in/documents/37343/931203/TATHLIP20169V011920_2019-2020.pdf/781650ee-0724-3cf2-9a4d-2077b0e4ac99?version=1.1&t=1668577106501&download=true
+saral_jeevan_bima_canarahsbc https://irdai.gov.in/documents/37343/563751/Saral+Jeevan+Bima_Policy+Document_2020-21.pdf/8ba29aa2-4738-dae0-5894-2074c83d1e8a?version=1.1&t=1667471556173
+saral_suraksha_bima_godigit https://irdai.gov.in/documents/37343/931203/GODPAIP21616V012021_2020-2021.pdf/0ddd40df-ace8-ae08-cd67-7235f9db7dcc?version=1.1&t=1668579842602
+bharat_griha_raksha_hdfcergo https://irdai.gov.in/documents/37343/993134/IRDAN125RP0003V01202021_GEN3978.pdf/0e292726-baf4-70e5-c9f7-66becc7169dd?version=1.1&t=1668233842502&download=true
+private_car_package https://irdai.gov.in/documents/37343/993134/60_GEN893.pdf/9513384e-0178-d466-f84f-7ffea9cf085b?version=1.1&t=1668236846220&download=true
+# --- India: regulation (IRDAI Master Circular on Health Insurance Business, 29 May 2024; third-party copy)
+in_irdai_health_master_circular_2024 https://mail.caalley.com/irda24/Master_Circular_on_Health_Insurance_Business_29052024.pdf
+# --- India: insurer-published wordings (health, fire/SME, pension, travel)
+in_corona_kavach_iffcotokio https://www.iffcotokio.co.in/content/dam/iffcotokio/pdfs/Policy-Wordings-Corona-Kavach.pdf
+in_bharat_sookshma_udyam_newindia https://www.newindia.co.in/assets/docs/know-more/fire/new-india-bharat-sookshma-udyam-suraksha-policy/Policy%20wordings.pdf
+in_std_fire_special_perils_godigit https://godigit.com/content/dam/godigit/directportal/en/downloads/property/policy-wordings-standard-fire-and-special-perils-policy-retail.pdf
+in_std_fire_special_perils_iffcotokio https://www.iffcotokio.co.in/content/dam/iffcotokio/policy-wordings/business/Standard_Fire_Special_Perils_Policy.pdf
+in_saral_pension_hdfclife https://www.hdfclife.com/content/dam/hdfclifeinsurancecompany/customer-services/policy-documents-pdf/retirement-live/HDFC-Life-Saral-Pension-101N141V03-Policy-Document.pdf
+in_travel_ace_intl_group_bajaj https://www.bajajgeneralinsurance.com/download-documents/travel-insurance/Travel-Ace/Travel-Ace-International-(Group)-Policy-Wordings.pdf
+in_travel_cfar_tataaig https://tataaig.com/s3/tata_aig_travel_insurance_CFAR_policy_wordings_4b4e5df767.pdf
+# --- United States: federal documents (public domain)
+us_flood_sfip_dwelling_form https://www.govinfo.gov/content/pkg/CFR-2024-title44-vol1/pdf/CFR-2024-title44-vol1-part61-appA1.pdf
+us_flood_sfip_general_property_form https://www.govinfo.gov/content/pkg/CFR-2024-title44-vol1/pdf/CFR-2024-title44-vol1-part61-appA2.pdf
+us_crop_insurance_basic_provisions https://www.govinfo.gov/content/pkg/CFR-2024-title7-vol6/pdf/CFR-2024-title7-vol6-sec457-8.pdf
+us_medicare_and_you https://www.medicare.gov/publications/10050-Medicare-and-You.pdf
+# --- United States: federal employee health plan brochure (hosted by OPM)
+us_fehb_bcbs_standard_basic_2026 https://www.opm.gov/healthcare-insurance/healthcare/plan-information/plans/pdf/2026/brochures/71-005.pdf

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "InsureLLM: an insurance-domain language model with retrieval-augmented generation"
+type: software
+authors:
+  - given-names: Abhishek
+    family-names: Tiwari
+version: 0.3.0
+date-released: 2026-12-13
+license: MIT
+repository-code: "https://github.com/abhishek-tiwari-nitrr/InsureLLM"
+keywords:
+  - large language models
+  - fine-tuning
+  - retrieval-augmented generation
+  - insurance
