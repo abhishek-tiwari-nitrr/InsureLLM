@@ -1,7 +1,8 @@
 """Pretraining loop for the SLM. The same loop does both stages:
 
 - pretrain: from scratch on general English (FineWeb-Edu), ~2.5B tokens
-- cpt (continued pretraining): start from the pretrain checkpoint, train on a mixture of   insurance text and general text (replay, so the model doesn't forget English)
+- cpt (continued pretraining): start from the pretrain checkpoint, train on a mixture of
+  insurance text and general text (replay, so the model doesn't forget English)
 """
 
 import json
