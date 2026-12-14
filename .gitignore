@@ -219,5 +219,15 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-# experiments
-temp/
+
+# InsureLLM: local training outputs (on Modal they live on the Volume)
+artifacts/
+# Downloaded policy PDFs: third-party documents, fetched with `insurellm fetch`
+data/pdfs/
+
+# Temporary files from training runs (logs, diagnostic scripts); kept until you delete them
+tmp/
+
+# Personal Use
+docs/concepts.md
+

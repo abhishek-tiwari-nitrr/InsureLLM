@@ -1,0 +1,6 @@
+# Normalise line endings: LF in the repository and the working tree, on every OS.
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.pdf binary
+*.safetensors binary

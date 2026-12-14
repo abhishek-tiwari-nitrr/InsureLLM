@@ -1,0 +1,26 @@
+# InsureLLM for Ollama: the fine-tuned model in artifacts/runs/hf_sft, run locally (GPU if it fits, else CPU). Build it from the project folder:
+#
+#   ollama create insurellm -f ollama/Modelfile --quantize q8_0
+#
+# q8_0 stores the weights in 8 bits (about 1.6 GB instead of 3.1 GB) with almost no loss.
+FROM ../artifacts/runs/hf_sft
+
+# Qwen2.5's chat format (ChatML), the format the model was fine-tuned in.
+TEMPLATE """{{- if .System }}<|im_start|>system
+{{ .System }}<|im_end|>
+{{ end }}{{- range .Messages }}<|im_start|>{{ .Role }}
+{{ .Content }}<|im_end|>
+{{ end }}<|im_start|>assistant
+"""
+
+# Used when the caller gives no system prompt (e.g. `ollama run insurellm`). The chat page
+# sends its own: the document prompt the model was trained with, or this chat one.
+SYSTEM """You are InsureLLM, a friendly assistant fine-tuned on insurance documents: Indian policies (Arogya Sanjeevani, Corona Kavach, Saral Jeevan Bima, Saral Pension, Bharat Griha Raksha, fire, private car and travel insurance, the IRDAI health master circular) and US documents (flood insurance, crop insurance, Medicare). Reply briefly and naturally. If the user greets you, greet them back and invite them to ask about these insurance policies."""
+
+# Greedy decoding, as in training and evaluation: no sampling, no repetition penalty (which
+# would discourage copying figures from the policy text).
+PARAMETER temperature 0
+PARAMETER repeat_penalty 1
+PARAMETER num_ctx 4096
+PARAMETER stop "<|im_end|>"
+PARAMETER stop "<|endoftext|>"
