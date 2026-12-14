@@ -7,6 +7,7 @@
 [![uv](https://img.shields.io/badge/deps-uv-6340ac)](https://docs.astral.sh/uv/)
 [![Ruff](https://img.shields.io/badge/lint-ruff-d7ff64)](https://docs.astral.sh/ruff/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![Demo video](https://img.shields.io/badge/demo-YouTube-ff0000)](https://youtu.be/8GIsiTyYdJI)
 
 InsureLLM fine-tunes `Qwen2.5-1.5B-Instruct` on 18 insurance documents (Indian standard products and insurer wordings, US federal flood, crop and Medicare publications) in two stages, domain-adaptive pretraining and instruction tuning, then serves it with retrieval-augmented generation. The whole pipeline runs on serverless GPUs ([Modal](https://modal.com)) for about $1 of compute and runs locally on a 4 GB consumer GPU.
 
@@ -19,6 +20,12 @@ A: The waiting period for pre-existing diseases is 48 months after the date of
 Q: What is the excess for a windscreen claim under a UK comprehensive car policy?
 A: INSUFFICIENT_CONTEXT                                  (no UK document in the corpus)
 ```
+
+## Demo
+
+[![InsureLLM demo: answering policy questions with citations, running locally](https://img.youtube.com/vi/8GIsiTyYdJI/maxresdefault.jpg)](https://youtu.be/8GIsiTyYdJI)
+
+The local chat page answering insurance policy questions with cited sources, and declining a question no document covers.
 
 ## Results
 
