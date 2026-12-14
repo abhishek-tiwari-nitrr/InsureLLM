@@ -31,6 +31,15 @@ Evaluated against the untouched base model on the same 17 questions, passages an
 | Perplexity on general English | 9.79 | 9.88 (no forgetting) |
 | Unanswerable question declined | yes | yes |
 
+## Models
+
+Both trained models are on the Hugging Face Hub, each with a model card covering usage, training data, evaluation and limitations.
+
+| Model | What it is | Keyword recall with passages | Size |
+|---|---|---|---|
+| [insurellm-qwen2.5-1.5b-instruct](https://huggingface.co/abhishek-tiwari-nitrr/insurellm-qwen2.5-1.5b-instruct) | Track B: `Qwen2.5-1.5B-Instruct`, full fine-tune (recommended) | **0.781** | 3.1 GB |
+| [insurellm-slm-100m](https://huggingface.co/abhishek-tiwari-nitrr/insurellm-slm-100m) | Track A: 100M-parameter Llama-style model trained from scratch, for comparison | 0.156 | 400 MB |
+
 ## How it works
 
 ![Pipeline](docs/images/pipeline.png)
@@ -62,11 +71,13 @@ make modal-setup            # log in to Modal; then create the `llm` and `huggin
 make modal-track-b          # prepare → instruction data → DAPT → SFT → evaluation
 ```
 
-**Run locally** (after downloading the trained model; GPU through [Ollama](https://ollama.com), else CPU):
+**Run locally** (GPU through [Ollama](https://ollama.com), else CPU):
 
 ```bash
+uv run hf download abhishek-tiwari-nitrr/insurellm-qwen2.5-1.5b-instruct --local-dir artifacts/runs/hf_sft
+uv run hf download abhishek-tiwari-nitrr/insurellm-slm-100m --local-dir artifacts/runs/slm_hf   # optional: Track A
 make ollama-model           # 8-bit build of the model, 1.6 GB
-make chat                   # chat page at http://127.0.0.1:7860
+make chat                   # chat page at http://127.0.0.1:7860; pick Track A or B per question
 uv run insurellm ask "What co-payment applies under Arogya Sanjeevani?" --backend hf
 ```
 
