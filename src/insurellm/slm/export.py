@@ -1,7 +1,11 @@
 """Export an SLM checkpoint as a standard Hugging Face Llama folder.
 
-The SLM is architecturally a Llama (RMSNorm, rotary embeddings in the rotate-half layout, SwiGLU, grouped-query attention, tied embeddings, no biases), so its weights load into `LlamaForCausalLM` unchanged: the logits match exactly. 
-The exported folder loads in transformers (with a KV cache), and the architecture is the Llama one that serving engines such as vLLM support; test a server with it before relying on it. llama.cpp's GGUF converter must be taught this custom tokenizer before it will convert the folder.
+The SLM is architecturally a Llama (RMSNorm, rotary embeddings in the rotate-half layout,
+SwiGLU, grouped-query attention, tied embeddings, no biases), so its weights load into
+`LlamaForCausalLM` unchanged: the logits match exactly.
+The exported folder loads in transformers (with a KV cache), and the architecture is the Llama
+one that serving engines such as vLLM support; test a server with it before relying on it.
+llama.cpp's GGUF converter must be taught this custom tokenizer before it will convert the folder.
 """
 
 import json

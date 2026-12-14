@@ -5,7 +5,7 @@ type: software
 authors:
   - given-names: Abhishek
     family-names: Tiwari
-version: 0.3.0
+version: 1.0.0
 date-released: 2026-12-13
 license: MIT
 repository-code: "https://github.com/abhishek-tiwari-nitrr/InsureLLM"

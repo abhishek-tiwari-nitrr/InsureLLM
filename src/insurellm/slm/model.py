@@ -1,7 +1,9 @@
 """A ~100M-parameter Llama-style decoder, written from scratch.
 
-Components (and why): RMSNorm (cheaper than LayerNorm, same quality), rotary position embeddings (no learned position table, extrapolates better), SwiGLU MLP (better than GELU at equal parameters), grouped-query attention (smaller KV cache at inference), tied input and output embeddings
-(saves 24.6M parameters - a quarter of this model).
+Components (and why): RMSNorm (cheaper than LayerNorm, same quality), rotary position
+embeddings (no learned position table, extrapolates better), SwiGLU MLP (better than GELU at
+equal parameters), grouped-query attention (smaller KV cache at inference), tied input and
+output embeddings (saves 24.6M parameters - a quarter of this model).
 """
 
 import math
